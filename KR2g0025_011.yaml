@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2g0025/krp/v1/juan/11
+seq: 11
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2g0025_WYG_011-1a, image: WYG0450/WYG0450-0088c.png}
+body:
+  text: 名臣碑傳琬琰之集上卷十一宋杜大圭編全卷原闕名臣碑傳琬琰之集上卷十一
+  hash: sha256:bcf8c6dc63c257aadc6fd72d393d7d5a8436fda7e4af1a21ba4122c11bb306a5
+metadata:
+  title: 名臣碑傳琬琰之集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:35:06.276727'
+  juan_title: 上卷十一
+  source:
+    repository: kanripo
+    path: KR2g0025/KR2g0025_011.txt
+hash: sha256:861ac7bd6508e1d3da5b401e4f9e047e130ec3092b080e17ae2783d7a134fb1a
