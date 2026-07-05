@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2g0025_WYG_011-1a, image: WYG0450/WYG0450-0088c.png}
 body:
-  text: 名臣碑傳琬琰之集上卷十一宋杜大圭編全卷原闕名臣碑傳琬琰之集上卷十一
-  hash: sha256:bcf8c6dc63c257aadc6fd72d393d7d5a8436fda7e4af1a21ba4122c11bb306a5
+  text: 名臣碑傳琬琰之集上巻十一宋杜大珪編全巻原闕名臣碑傳琬琰之集上巻十一
+  hash: sha256:74c97e6910382be3b395b631e0c1a222e462ceedfdb4fd893de15714f223da7e
 metadata:
   title: 名臣碑傳琬琰之集
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2g0025/KR2g0025_011.txt
-hash: sha256:861ac7bd6508e1d3da5b401e4f9e047e130ec3092b080e17ae2783d7a134fb1a
+hash: sha256:baa888c4ff2b1ea48d5b219ac030940b120e076a560f6ef2e18375b64149266b
